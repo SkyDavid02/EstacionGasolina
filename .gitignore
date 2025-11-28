@@ -1,0 +1,20 @@
+# Ignorar carpetas de Windows
+AppData/
+Thumbs.db
+Desktop.ini
+
+# Ignorar logs y temporales
+*.log
+*.tmp
+
+# Ignorar binarios y compilados (Visual Studio / C#)
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Ignorar configuraciones locales
+.vs/
+*.user
+*.suo
